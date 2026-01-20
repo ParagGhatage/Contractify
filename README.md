@@ -4,7 +4,8 @@ A full-stack Contract Management Platform built with Next.js and MongoDB that en
 
 ## 🚀 Live Demo
 
-The application is deployed and accessible at the provided URL.
+- The application is deployed and accessible at the provided URL.
+- URL : https://contractify-1245.vercel.app/
 
 ## 📋 Features
 

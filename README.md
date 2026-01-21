@@ -210,7 +210,7 @@ HTTP Status Codes:
 
 1. **Clone the repository:**
 ```bash
-git clone <repository-url>
+git clone https://github.com/ParagGhatage/Contractify.git
 cd app
 ```
 
